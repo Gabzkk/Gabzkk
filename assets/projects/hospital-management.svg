@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" role="img" aria-label="Hospital Management System — Role-based patient records">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181825"/>
+      <stop offset="100%" stop-color="#11111b"/>
+    </linearGradient>
+    <linearGradient id="glow3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#89dceb"/>
+      <stop offset="100%" stop-color="#74c7ec"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="656" height="356" rx="18" fill="url(#bg3)" stroke="#313244" stroke-width="2"/>
+  <g stroke="#313244" stroke-width="0.75" opacity="0.35">
+    <line x1="0" y1="90" x2="660" y2="90"/>
+    <line x1="0" y1="180" x2="660" y2="180"/>
+    <line x1="0" y1="270" x2="660" y2="270"/>
+    <line x1="220" y1="0" x2="220" y2="360"/>
+    <line x1="440" y1="0" x2="440" y2="360"/>
+  </g>
+  <rect x="34" y="30" width="52" height="5" rx="2.5" fill="url(#glow3)"/>
+  <text x="100" y="37" fill="#a6adc8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.6">03 // FULL-STACK WEB</text>
+  <!-- Schematic graphic on right -->
+  <g transform="translate(432, 82)" opacity="0.92">
+    <rect x="0" y="6" width="194" height="30" rx="6" fill="#1e1e2e" stroke="#585b70" stroke-width="1.5"/>
+    <rect x="10" y="15" width="56" height="12" rx="3" fill="#89dceb"/>
+    <rect x="0" y="46" width="58" height="126" rx="6" fill="#1e1e2e" stroke="#585b70" stroke-width="1.5"/>
+    <rect x="10" y="60" width="38" height="8" rx="2" fill="#89dceb" fill-opacity="0.7"/>
+    <rect x="10" y="78" width="32" height="8" rx="2" fill="#45475a"/>
+    <rect x="10" y="96" width="36" height="8" rx="2" fill="#45475a"/>
+    <rect x="68" y="46" width="126" height="126" rx="6" fill="#1e1e2e" stroke="#585b70" stroke-width="1.5"/>
+    <line x1="80" y1="74" x2="182" y2="74" stroke="#cdd6f4" stroke-width="2.5"/>
+    <line x1="80" y1="96" x2="162" y2="96" stroke="#585b70" stroke-width="2"/>
+    <rect x="80" y="118" width="46" height="36" rx="5" fill="#89dceb" fill-opacity="0.2" stroke="#89dceb" stroke-width="1.5"/>
+    <rect x="136" y="118" width="46" height="36" rx="5" fill="none" stroke="#585b70" stroke-width="1.5"/>
+    <text x="103" y="140" text-anchor="middle" fill="#89dceb" font-family="ui-monospace, monospace" font-size="10" font-weight="700">RBAC</text>
+    <text x="159" y="140" text-anchor="middle" fill="#a6adc8" font-family="ui-monospace, monospace" font-size="10">JWT</text>
+  </g>
+  <text x="34" y="116" fill="#cdd6f4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="700">Hospital System</text>
+  <text x="34" y="154" fill="#bac2de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">Searchable patient records with</text>
+  <text x="34" y="180" fill="#bac2de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">Admin, Doctor &amp; Staff dashboards.</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">
+    <rect x="34" y="232" width="72" height="32" rx="8" fill="#89dceb" fill-opacity="0.16" stroke="#89dceb" stroke-opacity="0.5"/>
+    <text x="70" y="253" text-anchor="middle" fill="#89dceb">React</text>
+    <rect x="116" y="232" width="84" height="32" rx="8" fill="#313244"/>
+    <text x="158" y="253" text-anchor="middle" fill="#cdd6f4">Express</text>
+    <rect x="210" y="232" width="106" height="32" rx="8" fill="#313244"/>
+    <text x="263" y="253" text-anchor="middle" fill="#cdd6f4">PostgreSQL</text>
+    <rect x="326" y="232" width="78" height="32" rx="8" fill="#313244"/>
+    <text x="365" y="253" text-anchor="middle" fill="#cdd6f4">Prisma</text>
+  </g>
+  <line x1="34" y1="296" x2="626" y2="296" stroke="#313244" stroke-width="1"/>
+  <text x="34" y="328" fill="#7f849c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Gabzkk/HospitalManagement · Docker</text>
+  <text x="626" y="328" text-anchor="end" fill="#89dceb" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Open repo →</text>
+</svg>
