@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/STATUS-Available%20for%20Projects-fab387?labelColor=1C2325&style=for-the-badge" alt="Available for Projects"/>
 </div>
 
-## 👻 A little about me...
+##  A little about me...
 
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=Gabzkk&data=followers,repositories,stars,commits&theme=dark)](https://github.com/Jurredr/github-widgetbox)
 
@@ -50,7 +50,7 @@ const Gabzkk = {
 };
 ```
 
-## 🛠️ Featured Projects (Clickable)
+## Featured Projects (Clickable)
 
 <div align="center">
 <table>
@@ -69,7 +69,7 @@ const Gabzkk = {
 > More security tools, CTF utilities, and lab experiments live in my public repositories: \
 > [`layered-decode`](https://github.com/Gabzkk/layered-decode) · [`CTF-arsenal`](https://github.com/Gabzkk/CTF-arsenal) · [`Persistance-footprint`](https://github.com/Gabzkk/Persistance-footprint) · [`recovery-validation`](https://github.com/Gabzkk/recovery-validation) · [`audioEx`](https://github.com/Gabzkk/audioEx) · [`Omarchy-notes-plugin`](https://github.com/Gabzkk/Omarchy-notes-plugin)
 
-## ☕ Support & Contact
+##  Support & Contact
 
 If you would like to support my open-source tools or reach out for web projects, security/CTF collaboration, or internships:
 
@@ -81,7 +81,7 @@ If you would like to support my open-source tools or reach out for web projects,
 | **Community**       | [UPHS-IC CITE](https://uphsisabela-cite.page.gd)                                         |
 
 <details open>
-<summary><a name="achievements"></a><h2>🏆 Competitions, Experience & Leadership</h2></summary>
+<summary><a name="achievements"></a><h2> Competitions, Experience & Leadership</h2></summary>
 
 | Year          | Title                              | Role / Details                                                                 |
 |:------------- |:---------------------------------- |:------------------------------------------------------------------------------ |
@@ -95,7 +95,7 @@ If you would like to support my open-source tools or reach out for web projects,
 </details>
 
 <details open>
-<summary><a name="significant-certificates"></a><h2>⚜️ Significant Certificates</h2></summary>
+<summary><a name="significant-certificates"></a><h2> Significant Certificates</h2></summary>
     <div align="center">
         <a href="./assets/Certificates/BTJA-velasco.pdf"><img src="./assets/Certificates/previews/btja.png" width="200" alt="Blue Team Junior Analyst (BTJA) — Security Blue Team"/></a>
         <a href="./assets/Certificates/Cybersec-Netacad-Velasco.pdf"><img src="./assets/Certificates/previews/cybersec-netacad.png" width="200" alt="Introduction to Cybersecurity — Cisco Networking Academy"/></a>
@@ -119,7 +119,7 @@ If you would like to support my open-source tools or reach out for web projects,
 </details>
 
 <details open>
-<summary><h3>📊 Statistics | </h3> <img height="20px" src="https://komarev.com/ghpvc/?username=Gabzkk&label=Profile%20Views&color=fab387&style=flat-square" alt="Profile Views" /></summary>
+<summary><h3> Statistics | </h3> <img height="20px" src="https://komarev.com/ghpvc/?username=Gabzkk&label=Profile%20Views&color=fab387&style=flat-square" alt="Profile Views" /></summary>
     <div align="center">
         <img alt="Gabzkk Contribution Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabzkk&theme=transparent" />
         <br/>
