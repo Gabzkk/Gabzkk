@@ -21,7 +21,7 @@
 
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=Gabzkk&data=followers,repositories,stars,commits&theme=dark)](https://github.com/Jurredr/github-widgetbox)
 
-I am **Dean Gabriel Velasco** (`Gabzkk` / `SUNBURN`), an **IT Student & Software Developer** based in Isabela, Philippines. I build practical web projects, study cybersecurity, and turn rough ideas into tools people can actually use.
+I am **Dean Gabriel Velasco** (`Gabzkk` / `SUNBURN`), an **IT Student & Software Developer** based in Isabela, Philippines. I build practical software projects, study cybersecurity, and turn rough ideas into tools people can actually use.
 
 [**Hack For Gov 5 Region II Champion (2026)**](#achievements) with team **Perps World Defenders**, and former **CITE Student Body Officer** (2023–2025) at UPHS-IC helping peers learn, ship projects, and stay curious about the technology they use every day.
 
